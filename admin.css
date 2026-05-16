@@ -1,0 +1,169 @@
+/* Conviro AI Chat — WordPress Admin Styles */
+
+.conviro-settings {
+    max-width: 800px;
+}
+
+.conviro-settings h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.conviro-settings h1::before {
+    content: '';
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    border-radius: 8px;
+}
+
+/* Connection status banner */
+.conviro-settings .notice-success {
+    border-left-color: #16a34a;
+    background: #f0fdf4;
+}
+
+.conviro-settings .notice-success p {
+    color: #15803d;
+    font-size: 14px;
+}
+
+/* Card sections */
+.conviro-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.conviro-card h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 16px;
+    padding: 0 0 12px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Form table refinements */
+.conviro-card .form-table th {
+    font-weight: 600;
+    color: #475569;
+    font-size: 13px;
+    padding: 12px 10px 12px 0;
+    width: 160px;
+}
+
+.conviro-card .form-table td {
+    padding: 12px 0;
+}
+
+.conviro-card input[type="text"],
+.conviro-card input[type="password"] {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.conviro-card input[type="text"]:focus,
+.conviro-card input[type="password"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+    outline: none;
+}
+
+.conviro-card input[type="color"] {
+    width: 48px;
+    height: 36px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 2px;
+    cursor: pointer;
+}
+
+.conviro-card select {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+.conviro-card .description {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.conviro-card .description a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.conviro-card .description a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.conviro-card .button {
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 6px 16px;
+    height: auto;
+    line-height: 1.5;
+    transition: all 0.15s;
+}
+
+#conviro-test-btn {
+    background: #2563eb;
+    color: #fff;
+    border-color: #2563eb;
+}
+
+#conviro-test-btn:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+/* Test result */
+#conviro-test-result,
+#conviro-wc-result {
+    margin-left: 12px;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+/* Checkbox labels */
+.conviro-card label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #334155;
+    cursor: pointer;
+}
+
+/* Submit button */
+.conviro-settings .submit .button-primary {
+    background: #2563eb;
+    border-color: #2563eb;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 8px 24px;
+    font-size: 14px;
+    height: auto;
+}
+
+.conviro-settings .submit .button-primary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}

@@ -1,0 +1,19 @@
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 2, June 1991
+
+ Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
+ 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+The plugin source code is licensed under GPL v2 or later, matching the
+header in `conviro-ai-chat.php`. The full GPL v2 text is available at:
+
+  https://www.gnu.org/licenses/gpl-2.0.html
+
+WordPress plugins published to the WordPress.org Plugin Directory are
+required to be GPL-compatible, which is why this project uses GPL v2
+rather than the MIT license used elsewhere in the Conviro ecosystem
+(e.g. the conviro-cookbook).
+
+Copyright (c) 2026 Wizutech OÜ
